@@ -1,0 +1,41 @@
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+    "name":"Gaming laptop",
+    "description": "Yüksek performanslı oyun bilgisayarı",
+    "price": 35000.00,
+    "stockQuantity": 10,"imageUrl": "laptop.jpg"
+}
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name":"Mekanik klavye",
+  "description": "RGB ışıklı",
+  "price": 2500.00,
+  "stockQuantity": 50,"imageUrl": "klavye.jpg"
+}
+
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name":"oyuncu koltugu",
+  "description": "Sirti rahatlatan kamburu yok eden hayal urunu koltuk.",
+  "price": 7000.00,
+  "stockQuantity": 10,"imageUrl": "koltuk.jpg"
+}
+
+###
+POST http://localhost:8080/api/products
+Content-Type: application/json
+
+{
+  "name":"oyuncu mouse",
+  "description": "DPI 1000 e kadar varan 3 seçenek ile oyunlarda istediginiz hassasiyete ulasabilirsiniz.",
+  "price": 1000.00,
+  "stockQuantity": 10,"imageUrl": "mouse.jpg"
+}
